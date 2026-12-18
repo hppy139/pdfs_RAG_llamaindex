@@ -1,0 +1,42 @@
+{
+  "2025_a92c5add": {
+    "doc_id": "2025_a92c5add",
+    "filename": "2025年交通运输行业发展统计公报.pdf",
+    "source_path": "C:\\Users\\Lenovo\\Desktop\\20261119RAG\\debug\\project_pdfs_RAG\\data\\pdfs\\2025年交通运输行业发展统计公报.pdf",
+    "sha256": "a92c5add1de3b0b1c6e6f4d28e54daf5afa7e91fe5f66bc1ac820bf7f71dd006",
+    "node_count": 13,
+    "updated_at": "2026-12-16T06:41:43.042034+00:00"
+  },
+  "2025_58f1b5ba": {
+    "doc_id": "2025_58f1b5ba",
+    "filename": "2025年全国民用运输机场生产统计公报.pdf",
+    "source_path": "C:\\Users\\Lenovo\\Desktop\\20261119RAG\\debug\\project_pdfs_RAG\\data\\pdfs\\2025年全国民用运输机场生产统计公报.pdf",
+    "sha256": "58f1b5ba79a52773fb0177099c6a2a432588515fc537eb3e6a118fd26ce42f49",
+    "node_count": 5,
+    "updated_at": "2026-12-16T06:41:43.042034+00:00"
+  },
+  "2025_c6db36ed": {
+    "doc_id": "2025_c6db36ed",
+    "filename": "2025年民航行业发展统计公报.pdf",
+    "source_path": "C:\\Users\\Lenovo\\Desktop\\20261119RAG\\debug\\project_pdfs_RAG\\data\\pdfs\\2025年民航行业发展统计公报.pdf",
+    "sha256": "c6db36ed21fc2aff293d7e5bac6754d35f850eebd9c616e3106a4ebe290322bc",
+    "node_count": 24,
+    "updated_at": "2026-12-16T06:41:43.042034+00:00"
+  },
+  "2025_ff83060c": {
+    "doc_id": "2025_ff83060c",
+    "filename": "2025年邮政行业发展统计公报.pdf",
+    "source_path": "C:\\Users\\Lenovo\\Desktop\\20261119RAG\\debug\\project_pdfs_RAG\\data\\pdfs\\2025年邮政行业发展统计公报.pdf",
+    "sha256": "ff83060cdd5d7f4f92f2d9c5fbf0a55bf27e44fc677a94380c756871d06a1a69",
+    "node_count": 5,
+    "updated_at": "2026-12-16T06:41:43.042034+00:00"
+  },
+  "2025_bf5e2df5": {
+    "doc_id": "2025_bf5e2df5",
+    "filename": "2025年铁道统计公报.pdf",
+    "source_path": "C:\\Users\\Lenovo\\Desktop\\20261119RAG\\debug\\project_pdfs_RAG\\data\\pdfs\\2025年铁道统计公报.pdf",
+    "sha256": "bf5e2df5b94389bd9e2ad7165a79cafae326c5a384c0565676015785e950ede0",
+    "node_count": 9,
+    "updated_at": "2026-12-16T06:41:43.042034+00:00"
+  }
+}
